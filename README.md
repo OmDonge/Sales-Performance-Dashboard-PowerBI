@@ -1,33 +1,85 @@
-# Sales Performance Dashboard - Power BI
+# Sales Performance Dashboard | Power BI
 
-## Project Overview
-Developed an interactive Power BI dashboard to analyze sales performance, profitability, customer trends, and regional performance using retail transaction data.
+## Business Problem
 
-## Tools Used
+Organizations often struggle to track sales performance across regions, categories, and products. This dashboard provides a centralized view of key sales metrics to support data-driven decision-making.
+
+---
+
+## Project Objective
+
+To analyze retail sales data and identify:
+
+- Revenue trends
+- Profitability drivers
+- Top-performing products
+- Regional performance
+- Business growth opportunities
+
+---
+
+## Tools & Technologies
+
 - Power BI
-- Excel
 - DAX
+- Excel
 - Data Modeling
 
-## Key Insights
-- Analyzed sales and profit trends across regions.
-- Identified top-performing products and categories.
-- Created KPI cards for Sales, Profit, and Orders.
-- Built interactive filters and drill-down reports.
+---
+
+## Key Performance Indicators (KPIs)
+
+- Total Sales
+- Total Profit
+- Total Orders
+- Profit Margin
+- Sales Growth Trends
+
+---
 
 ## Dashboard Features
-- Total Sales KPI
-- Total Profit KPI
-- Total Orders KPI
+
+### Executive Overview
+- Sales KPI Tracking
+- Profit KPI Tracking
+- Order Volume Analysis
+
+### Regional Analysis
 - Sales by Region
-- Sales by Category
-- Monthly Sales Trend
-- Top Products Analysis
+- Profit by Region
+
+### Product Analysis
+- Top Products
+- Category Performance
+
+### Trend Analysis
+- Monthly Sales Trends
+- Profit Trends
+
+---
+
+## Business Insights
+
+- Identified high-performing regions contributing the majority of revenue.
+- Highlighted profitable product categories.
+- Revealed sales trends across different periods.
+- Enabled quick identification of business growth opportunities.
+
+---
 
 ## Skills Demonstrated
-- Power BI
-- Data Visualization
-- Dashboard Development
-- Business Intelligence
+
+- Data Cleaning
+- Data Modeling
+- DAX Measures
 - KPI Reporting
-- Data Analysis
+- Dashboard Design
+- Business Intelligence
+- Data Visualization
+- Analytical Thinking
+
+---
+
+## Dashboard Preview
+
+(Add screenshots here)
